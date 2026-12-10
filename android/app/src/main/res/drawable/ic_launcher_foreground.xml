@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A simple schoolhouse with a flag. Kept inside the 66dp safe zone of the adaptive icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- flag pole and flag -->
+    <path android:fillColor="#FFFFFF" android:pathData="M53,20L55,20L55,31L53,31Z" />
+    <path android:fillColor="#10B981" android:pathData="M55,20L65,24L55,28Z" />
+    <!-- roof -->
+    <path android:fillColor="#D4AF37" android:pathData="M54,30L26,49L82,49Z" />
+    <!-- walls -->
+    <path android:fillColor="#FFFFFF" android:pathData="M31,49L77,49L77,78L31,78Z" />
+    <!-- door -->
+    <path android:fillColor="#0B1F3A" android:pathData="M49,78L49,62L59,62L59,78Z" />
+    <!-- windows -->
+    <path android:fillColor="#0B1F3A" android:pathData="M36,55L44,55L44,63L36,63Z" />
+    <path android:fillColor="#0B1F3A" android:pathData="M64,55L72,55L72,63L64,63Z" />
+</vector>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Deliberately unsafe. The manifest gate must reject this file. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+    <application android:allowBackup="true" android:usesCleartextTraffic="true">
+        <service android:name="com.example.EvilService" android:exported="true" />
+        <activity android:name="com.example.MainActivity" android:exported="true" />
+    </application>
+</manifest>

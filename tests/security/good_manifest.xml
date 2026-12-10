@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A safe offline manifest. The manifest gate must accept this file. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <application android:allowBackup="false" android:usesCleartextTraffic="false">
+        <activity android:name="com.example.MainActivity" android:exported="true" />
+        <service android:name="com.example.InternalService" android:exported="false" />
+    </application>
+</manifest>

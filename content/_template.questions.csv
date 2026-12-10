@@ -1,0 +1,3 @@
+id,exam_code,subject,topic,prompt,option_a,option_b,option_c,option_d,answer,explanation,source,license,verification,version,origin
+my-001,MYEXAM,My Subject,First topic,"Write the question here, commas are fine inside quotes","Option A","Option B","Option C","Option D",B,"Why B is correct.",,,UNVERIFIED,1,USER
+my-002,MYEXAM,My Subject,First topic,"A question from a source you may use","Option A","Option B","Option C","Option D",A,"Why A is correct.",Name of the book or paper,License or permission note,VERIFIED,1,USER

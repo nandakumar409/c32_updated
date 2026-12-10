@@ -1,0 +1,3 @@
+exam_code,exam_name,subject,subject_importance,topic,estimated_minutes,difficulty,prerequisites
+MYEXAM,My Exam,My Subject,3,First topic,45,2,
+MYEXAM,My Exam,My Subject,3,Second topic,60,3,First topic

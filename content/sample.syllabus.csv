@@ -1,0 +1,52 @@
+exam_code,exam_name,subject,subject_importance,topic,estimated_minutes,difficulty,prerequisites
+UPSC,UPSC Civil Services (Prelims),History,5,Ancient India basics,60,2,
+UPSC,UPSC Civil Services (Prelims),History,5,Medieval India,60,3,Ancient India basics
+UPSC,UPSC Civil Services (Prelims),History,5,Modern India - freedom struggle,90,3,Medieval India
+UPSC,UPSC Civil Services (Prelims),Polity,5,Constitutional framework,60,2,
+UPSC,UPSC Civil Services (Prelims),Polity,5,Fundamental Rights and DPSP,60,3,Constitutional framework
+UPSC,UPSC Civil Services (Prelims),Polity,5,Parliament and Executive,75,3,Constitutional framework
+UPSC,UPSC Civil Services (Prelims),Polity,5,Judiciary,45,3,Constitutional framework
+UPSC,UPSC Civil Services (Prelims),Geography,4,Physical geography basics,60,2,
+UPSC,UPSC Civil Services (Prelims),Geography,4,Indian geography,60,3,Physical geography basics
+UPSC,UPSC Civil Services (Prelims),Economy,4,Basic macroeconomics,60,2,
+UPSC,UPSC Civil Services (Prelims),Economy,4,Banking and public finance,60,3,Basic macroeconomics
+UPSC,UPSC Civil Services (Prelims),Environment,3,Ecology basics,45,2,
+UPSC,UPSC Civil Services (Prelims),Environment,3,Biodiversity and conservation,45,3,Ecology basics
+NEET,NEET,Physics,5,Units and measurements,45,1,
+NEET,NEET,Physics,5,Kinematics,60,2,Units and measurements
+NEET,NEET,Physics,5,Laws of motion,60,3,Kinematics
+NEET,NEET,Physics,5,Work energy and power,60,3,Laws of motion
+NEET,NEET,Physics,5,Electrostatics,75,3,
+NEET,NEET,Chemistry,5,Some basic concepts of chemistry,60,2,
+NEET,NEET,Chemistry,5,Atomic structure,60,3,Some basic concepts of chemistry
+NEET,NEET,Chemistry,5,Chemical bonding,60,3,Atomic structure
+NEET,NEET,Chemistry,5,Organic chemistry basics,75,3,
+NEET,NEET,Biology,5,Cell structure,60,2,
+NEET,NEET,Biology,5,Cell division,45,2,Cell structure
+NEET,NEET,Biology,5,Genetics and heredity,75,3,Cell division
+NEET,NEET,Biology,5,Digestion and respiration,75,3,
+NEET,NEET,Biology,5,Photosynthesis in plants,60,3,
+SQL,SQL,Fundamentals,5,Relational concepts,45,1,
+SQL,SQL,Fundamentals,5,Data types and DDL,45,2,Relational concepts
+SQL,SQL,Fundamentals,5,SELECT basics,45,1,Relational concepts
+SQL,SQL,Fundamentals,5,INSERT UPDATE DELETE,45,2,Data types and DDL;SELECT basics
+SQL,SQL,Querying,5,Filtering with WHERE,45,2,SELECT basics
+SQL,SQL,Querying,5,Aggregate functions and GROUP BY,60,3,Filtering with WHERE
+SQL,SQL,Querying,5,Joins,75,3,Filtering with WHERE
+SQL,SQL,Querying,5,Subqueries,60,4,Joins
+SQL,SQL,Advanced,3,Window functions,60,4,Aggregate functions and GROUP BY
+SQL,SQL,Advanced,3,Indexes and performance,60,4,Joins
+SQL,SQL,Advanced,3,Transactions and isolation,60,4,INSERT UPDATE DELETE
+SQL,SQL,Advanced,3,Normalization,45,3,Relational concepts
+PYTHON,Python,Basics,5,Variables and data types,45,1,
+PYTHON,Python,Basics,5,Control flow,45,2,Variables and data types
+PYTHON,Python,Basics,5,Loops,45,2,Control flow
+PYTHON,Python,Data structures,5,Lists and tuples,45,2,Loops
+PYTHON,Python,Data structures,5,Dictionaries and sets,45,2,Lists and tuples
+PYTHON,Python,Data structures,5,Comprehensions,45,3,Lists and tuples
+PYTHON,Python,Functions and OOP,4,Functions and scope,60,3,Control flow
+PYTHON,Python,Functions and OOP,4,Classes and objects,60,3,Functions and scope
+PYTHON,Python,Functions and OOP,4,Exceptions,45,3,Functions and scope
+PYTHON,Python,Standard library,3,Modules and imports,30,2,Functions and scope
+PYTHON,Python,Standard library,3,File handling,45,3,Exceptions
+PYTHON,Python,Standard library,3,Iterators and generators,60,4,Comprehensions
