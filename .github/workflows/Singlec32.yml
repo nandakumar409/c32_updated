@@ -1,4 +1,4 @@
-name: Build APK
+name: Singlec32 apk
 
 on:
   workflow_dispatch:
